@@ -1,5 +1,6 @@
+
+#### 게임 선택 화면
 ```Javascript
-// 게임 선택 화면
 teamData = [
     {
         id: 1,
@@ -57,8 +58,10 @@ teamData = [
         },
     },
 ];
+```
 
-// 게임 진행 로그
+#### 게임 진행 로그
+```Javascript
 log = [
     {
         number: 7,
@@ -95,8 +98,10 @@ log = [
         result: '안타'
     }
 ]
+```
 
-// 볼 카운트
+#### 볼 카운트
+```Javascript
 ballCount = [{
     strike: 2,
     ball: 3,
@@ -114,8 +119,10 @@ chance = [{
     top_bottom: "top",
     chance: "수비"
 }]
+```
 
-// 점수판
+#### 점수판
+```Javascript
 scoreBoard = [{
     away: {
         teamName: 'LA 다저스',
@@ -128,8 +135,10 @@ scoreBoard = [{
         score: 5
     },
 }]
+```
 
-// 현재 투수, 타자 정보
+#### 현재 투수, 타자 정보
+```Javascript
 currentPlayer = [{
     pitcher: {
         name: 'choi',
@@ -141,9 +150,10 @@ currentPlayer = [{
         hit: 0
     }
 }]
+```
 
-
-// 상세 점수판
+#### 상세 점수판
+```Javascript
 detailScore = [{
     away: {
         teamName: 'LA 다저스',
@@ -190,8 +200,10 @@ detailScore = [{
         totalScore: 5
     },
 }]
+```
 
-// 상세 선수 명단
+#### 상세 선수 명단
+```Javascript
 playerList = [{
     away: {
         teamName: 'Cap',
