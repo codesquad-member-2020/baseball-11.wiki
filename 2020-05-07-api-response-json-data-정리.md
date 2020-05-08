@@ -3,7 +3,7 @@
 ```Javascript
 teamData = [
     {
-        id: 1,
+        gameNumber: 1,
         away: {
             teamName: '키움',
             player: null,
@@ -14,7 +14,7 @@ teamData = [
         },
     },
     {
-        id: 2,
+        gameNumber: 2,
         away: {
             teamName: 'LG',
             player: null,
@@ -25,35 +25,13 @@ teamData = [
         },
     },
     {
-        id: 3,
+        gameNumber: 3,
         away: {
             teamName: '한화',
             player: null,
         },
         home: {
             teamName: '삼성',
-            player: null,
-        },
-    },
-    {
-        id: 4,
-        away: {
-            teamName: 'LA 다저스',
-            player: null,
-        },
-        home: {
-            teamName: '맨유',
-            player: null,
-        },
-    },
-    {
-        id: 5,
-        away: {
-            teamName: '레알마드리드',
-            player: null,
-        },
-        home: {
-            teamName: '토트넘',
             player: null,
         },
     },
