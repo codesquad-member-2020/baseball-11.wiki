@@ -1,5 +1,8 @@
 
 #### 게임 선택 화면
+
+- GET /teams
+
 ```Javascript
 teamData = [
     {
