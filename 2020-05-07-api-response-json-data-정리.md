@@ -128,15 +128,15 @@ log = [
 {
   "gamedata": { 
 	"ballCount" : {
-    	  "strike": 2,
-    	  "ball": 3,
-    	  "out": 2
+    	    "strike": 2,
+    	    "ball": 3,
+    	    "out": 2
 	},
 	"baseCount" : 3,
-	"chance" : {
-    	  "inning" : 2,
-    	  "topBottom": "top",
-    	  "position": "수비"
+	"game" : {
+    	    "inning" : 2,
+    	    "topBottom": "top",
+    	    "position": "수비"
 	}
     }
 }
@@ -147,7 +147,7 @@ log = [
 | gamedata  | 게임 데이터                             |
 | ballCount | 볼카운트 (strike, ball, out)            |
 | baseCount | 주루 (1루 2루 3루) : 주루는 숫자로 표현 |
-| chance    | 팀의 공격, 수비 표시                    |
+| game    | 팀의 공격, 수비 표시                    |
 | topBottom | "top"(초), "bottom"(말)                 |
 
 
