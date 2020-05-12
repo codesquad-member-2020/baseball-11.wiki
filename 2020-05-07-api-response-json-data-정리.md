@@ -1,7 +1,10 @@
 
-#### 게임 선택 화면
+## 게임 선택 화면
 
-- GET /teams
+
+### 팀 조회
+
+- GET api/teams
 
 ```Javascript
 teamData = [
@@ -40,6 +43,18 @@ teamData = [
     },
 ];
 ```
+
+
+
+### 팀 선택
+
+- POST /api/teams/{id}
+
+```json
+빈데이터
+```
+
+
 
 #### 게임 진행 로그
 ```Javascript
