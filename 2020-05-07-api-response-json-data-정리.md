@@ -270,7 +270,7 @@ detailScore = [{
             	}
         	],
         	totalsBatterBox: 9,
-        	totalshit: 4,
+        	totalsHit: 4,
         	totalsOut: 5
     	},
 
@@ -297,7 +297,7 @@ detailScore = [{
             	}
         	],
         	totalsBatterBox: 9,
-        	totalshit: 4,
+        	totalsHit: 4,
         	totalsOut: 5
     	},
 	}]
