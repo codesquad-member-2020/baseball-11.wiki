@@ -1,5 +1,15 @@
-
 ## 게임 선택 화면
+
+### Github-OAuth
+
+- 링크 : https://github.com/login/oauth/authorize/?client_id=4946b46078dcaa5adfa6&scope=user
+
+링크타고 성공하면 github 아이디 반환 + 쿠키에 jwt 넣어서 보냄
+
+```json
+'github-id'
+```
+
 
 
 ### 팀 조회
@@ -11,10 +21,12 @@ teamData = [
     {
         gameNumber: 1,
         away: {
+            id : 1,
             teamName: '키움',
             player: null,
         },
         home: {
+            id : 2,
             teamName: '롯데',
             player: null,
         },
@@ -22,10 +34,12 @@ teamData = [
     {
         gameNumber: 2,
         away: {
+            id : 3,
             teamName: 'LG',
             player: null,
         },
         home: {
+            id : 4,
             teamName: '두산',
             player: null,
         },
@@ -33,10 +47,12 @@ teamData = [
     {
         gameNumber: 3,
         away: {
+            id : 5
             teamName: '한화',
             player: null,
         },
         home: {
+            id : 6
             teamName: '삼성',
             player: null,
         },
@@ -49,14 +65,22 @@ teamData = [
 ### 팀 선택
 
 - POST /api/teams/{id}
+- 유저가 없어서 선택 성공시
 
 ```json
-빈데이터
+true
+```
+
+- 유저가 이미 있어서 선택 실패시 (만들고 있음)
+
+```
+false
 ```
 
 
 
 #### 게임 진행 로그
+
 ```Javascript
 log = [
     {
@@ -97,6 +121,7 @@ log = [
 ```
 
 #### 볼 카운트
+
 ```Javascript
 ballCount = [{
     strike: 2,
@@ -118,6 +143,7 @@ chance = [{
 ```
 
 #### 점수판
+
 ```Javascript
 scoreBoard = [{
     away: {
@@ -134,6 +160,7 @@ scoreBoard = [{
 ```
 
 #### 현재 투수, 타자 정보
+
 ```Javascript
 currentPlayer = [{
     pitcher: {
@@ -149,6 +176,7 @@ currentPlayer = [{
 ```
 
 #### 상세 점수판
+
 ```Javascript
 detailScore = [{
     away: {
@@ -199,6 +227,7 @@ detailScore = [{
 ```
 
 #### 상세 선수 명단
+
 ```Javascript
 playerList = [{
     away: {
