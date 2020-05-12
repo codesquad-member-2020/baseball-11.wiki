@@ -137,7 +137,7 @@ log = [
     	  "inning" : 2,
     	  "topBottom": "top",
     	  "position": "수비"
-		}
+	}
     }
 }
 ```
