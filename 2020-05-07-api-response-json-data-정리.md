@@ -60,6 +60,7 @@ teamData = [
     },
 ];
 ```
+
 <br>
 
 
@@ -77,6 +78,7 @@ true
 ```
 false
 ```
+
 <br>
 
 
@@ -120,6 +122,7 @@ log = [
     }
 ]
 ```
+
 <br>
 
 ### 볼 카운트
@@ -147,7 +150,7 @@ log = [
 | gamedata  | 게임 데이터                             |
 | ballCount | 볼카운트 (strike, ball, out)            |
 | baseCount | 주루 (1루 2루 3루) : 주루는 숫자로 표현 |
-| game    | 팀의 공격, 수비 표시                    |
+| game      | 팀의 공격, 수비 표시                    |
 | topBottom | "top"(초), "bottom"(말)                 |
 
 
@@ -237,62 +240,68 @@ detailScore = [{
 }]
 ```
 
-#### 상세 선수 명단
 
-```Javascript
-playerList = [{
-    away: {
-        teamName: 'Cap',
-        teamInfo: [
-            {
-                battingOrder: 1,
-                name: 'kim',
-                batterBox: 1,
-                hit: 1,
-                out: 0,
-                average: 0.333
 
-            },
-            {
-                battingOrder: 2,
-                name: 'Lee',
-                batterBox: 1,
-                hit: 1,
-                out: 0,
-                average: 0.333
+### 상세 선수 명단
 
-            }
-        ],
-        totalsBatterBox: 9,
-        totalshit: 4,
-        totalsOut: 5
-    },
-
-    home: {
-        teamName: 'Marvel',
-        teamInfo: [
-            {
-                battingOrder: 1,
-                name: 'kim',
-                batterBox: 1,
-                hit: 1,
-                out: 0,
-                average: 0.333
-
-            },
-            {
-                battingOrder: 2,
-                name: 'Lee',
-                batterBox: 1,
-                hit: 1,
-                out: 0,
-                average: 0.333
-
-            }
-        ],
-        totalsBatterBox: 9,
-        totalshit: 4,
-        totalsOut: 5
-    },
-}]
 ```
+{
+	playerList : [{
+    	away: {
+        	teamName: 'Cap',
+        	teamInfo: [
+            	{
+                	battingOrder: 1,
+                	name: 'kim',
+                	batterBox: 1,
+                	hit: 1,
+                	out: 0,
+                	average: 0.333
+
+            	},
+            	{
+                	battingOrder: 2,
+                	name: 'Lee',
+                	batterBox: 1,
+                	hit: 1,
+                	out: 0,
+                	average: 0.333
+
+            	}
+        	],
+        	totalsBatterBox: 9,
+        	totalshit: 4,
+        	totalsOut: 5
+    	},
+
+    	home: {
+        	teamName: 'Marvel',
+        	teamInfo: [
+            	{
+                	battingOrder: 1,
+                	name: 'kim',
+                	batterBox: 1,
+                	hit: 1,
+                	out: 0,
+                	average: 0.333
+
+            	},
+            	{
+                	battingOrder: 2,
+                	name: 'Lee',
+                	batterBox: 1,
+                	hit: 1,
+                	out: 0,
+                	average: 0.333
+
+            	}
+        	],
+        	totalsBatterBox: 9,
+        	totalshit: 4,
+        	totalsOut: 5
+    	},
+	}]
+}
+```
+
+
