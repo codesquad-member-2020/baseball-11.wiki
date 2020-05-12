@@ -11,6 +11,7 @@
 ```
 
 
+<br>
 
 ### 팀 조회
 
@@ -59,7 +60,7 @@ teamData = [
     },
 ];
 ```
-
+<br>
 
 
 ### 팀 선택
@@ -76,10 +77,10 @@ true
 ```
 false
 ```
+<br>
 
 
-
-#### 게임 진행 로그
+### 게임 진행 로그
 
 ```Javascript
 log = [
@@ -119,30 +120,40 @@ log = [
     }
 ]
 ```
+<br>
 
-#### 볼 카운트
+### 볼 카운트
 
-```Javascript
-ballCount = [{
-    strike: 2,
-    ball: 3,
-    out: 2
-}]
-
-// 잔루 상황
-baseCount = [{
-    base: 3
-}]
-
-// 공수 상태
-chance = [{
-    inning: 2,
-    top_bottom: "top",
-    chance: "수비"
-}]
+```Json
+{
+  "gamedata": { 
+	"ballCount" : {
+    	  "strike": 2,
+    	  "ball": 3,
+    	  "out": 2
+	},
+	"baseCount" : 3,
+	"chance" : {
+    	  "inning" : 2,
+    	  "topBottom": "top",
+    	  "position": "수비"
+		}
+    }
+}
 ```
 
-#### 점수판
+| 키        | 값                                      |
+| --------- | --------------------------------------- |
+| gamedata  | 게임 데이터                             |
+| ballCount | 볼카운트 (strike, ball, out)            |
+| baseCount | 주루 (1루 2루 3루) : 주루는 숫자로 표현 |
+| chance    | 팀의 공격, 수비 표시                    |
+| topBottom | "top"(초), "bottom"(말)                 |
+
+
+<br>
+
+### 점수판
 
 ```Javascript
 scoreBoard = [{
