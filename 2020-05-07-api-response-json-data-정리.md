@@ -82,6 +82,26 @@ false
 <br>
 
 
+
+### 팀 대기
+
+- POST /api/games/{id}
+
+- 유저대기시
+
+```
+false
+```
+
+- 유저 매칭 성공
+
+```
+true
+```
+
+
+
+
 ### 게임 진행 로그
 
 ```Javascript
@@ -244,7 +264,7 @@ detailScore = [{
 
 ### 상세 선수 명단
 
-- GET /api/game/{id}/players (그다음 커밋에는 /api/games/1players)
+- GET /api/games/{id}/players 
 
 ```
 {
