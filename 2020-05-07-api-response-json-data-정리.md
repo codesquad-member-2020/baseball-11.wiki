@@ -244,6 +244,8 @@ detailScore = [{
 
 ### 상세 선수 명단
 
+- GET /api/game/{id}/players (그다음 커밋에는 /api/games/1players)
+
 ```
 {
 	playerList : [{
@@ -303,5 +305,3 @@ detailScore = [{
 	}]
 }
 ```
-
-
